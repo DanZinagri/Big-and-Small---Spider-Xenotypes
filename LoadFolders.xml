@@ -1,11 +1,17 @@
 <loadFolders>
 	<v1.6>
 		<li>/</li>
+		<!-- Patches apply last-listed first, so these two run right after 1.6/Patches. -->
+		<li IfModActiveAll="vera.bug,RedMattis.BigSmall.Core">1.6/Mods/BugpartsGenesAndMore</li>
+		<li IfModActiveAll="vera.bug,RedMattis.MoreXenos">1.6/Mods/BugpartsMoreXenos</li>
 		<li>1.6</li>
 		<li IfModNotActive="RedMattis.BigSmall.Core">1.6/Mods/NoGenesAndMore</li>
 	</v1.6>
 	<v1.7>
 		<li>/</li>
+		<!-- Patches apply last-listed first, so these two run right after 1.7/Patches. -->
+		<li IfModActiveAll="vera.bug,RedMattis.BigSmall.Core">1.7/Mods/BugpartsGenesAndMore</li>
+		<li IfModActiveAll="vera.bug,RedMattis.MoreXenos">1.7/Mods/BugpartsMoreXenos</li>
 		<li>1.7</li>
 		<li IfModNotActive="RedMattis.BigSmall.Core">1.7/Mods/NoGenesAndMore</li>
 		<li IfModActive="DanZinagri.CaravanCarriers">1.7/Mods/CaravanCarriers</li>

@@ -135,8 +135,8 @@
   <XenotypeDef MayRequire="oskarpotocki.vfe.classical">
     <defName>TyrianWeaver</defName>
     <label>Tyrian Weaver</label>
-    <description>A human spider hybrid that excels at crafting and produces their own high quality silk.</description>
-    <descriptionShort>Silk producing spider</descriptionShort>
+    <description>A human spider hybrid that excels at intellectual work and produces their own tyrian cloth.</description>
+    <descriptionShort>Tyrian producing spider</descriptionShort>
     <iconPath>UI/Icons/Xenotypes/SpiderIcon</iconPath>
     <inheritable>true</inheritable>
     <genes>
@@ -162,8 +162,8 @@
   <XenotypeDef MayRequire="vanillaracesexpanded.sanguophage">
     <defName>Hemox</defName>
     <label>Hemox</label>
-    <description>A strange creature, created by Sanguophages to become a living hemogen transport, beyond that of a normal creature. (WIP)</description>
-    <descriptionShort>Silk producing spider</descriptionShort>
+    <description>A strange creature, created by Sanguophages to become a living hemogen transport, beyond that of a normal creature.</description>
+    <descriptionShort>Hemogen producing spider</descriptionShort>
     <iconPath>UI/Icons/Xenotypes/SpiderIcon</iconPath>
     <inheritable>true</inheritable>
     <genes>
